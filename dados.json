@@ -1,60 +1,11 @@
 {
   "disciplinas": [
     {
-      "data": "25/10/2025",
-      "semana": 1,
-      "tema": "REVISÃO BIOLOGIA SSA1 - FICHA 1",
-      "pdf": "https://janeladosport.github.io/gabaritofichas/files/REVBIOSSA1_F1.pdf",
-      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabarito1.json"
-    },
-    {
-      "data": "25/10/2025",
+      "data": "27/11/2026",
       "semana": "1",
-      "tema": "REVISÃO BIOLOGIA SSA1 - FICHA 2",
-      "pdf": "https://janeladosport.github.io/gabaritofichas/files/REVBIOSSA1_F2.pdf",
-      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabarito2.json"
-    },
-    {
-      "data": "25/10/2025",
-      "semana": "1",
-      "tema": "REVISÃO BIOLOGIA SSA1 - FICHA 3",
-      "pdf": "https://janeladosport.github.io/gabaritofichas/files/REVBIOSSA1_F3.pdf",
-      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabarito3.json"
-    },
-    {
-      "data": "29/10/2025",
-      "semana": "2",
-      "tema": "FICHA DE BIOLOGIA - TRANSTORNOS ALIMENTARES, PROCESSOS HETEROTRÓFICOS E ÁCIDOS NUCLEICOS",
-      "pdf": "https://janeladosport.github.io/gabaritofichas/files/BIO291025.pdf",
-      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/ficha29.10.25-alan-lobo.json"
-    },
-    {
-      "data": "30/10/2025",
-      "semana": "2",
-      "tema": "REVISÃO BIOLOGIA SSA1 - FICHA 4",
-      "pdf": "https://janeladosport.github.io/gabaritofichas/files/REVBIOSSA1_F4.pdf",
-      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabarito4.json"
-    },
-    {
-      "data": "30/10/2025",
-      "semana": "2",
-      "tema": "REVISÃO BIOLOGIA SSA1 - FICHA 5",
-      "pdf": "https://janeladosport.github.io/gabaritofichas/files/REVBIOSSA1_F5.pdf",
-      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabarito5.json"
-    },
-    {
-      "data": "25/11/2025",
-      "semana": "3",
-      "tema": "REVISÃO BIOLOGIA SSA1 - FICHA 6",
-      "pdf": "https://janeladosport.github.io/gabaritofichas/files/REVBIOSSA1_F6.pdf",
-      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabarito6.json"
-    },
-    {
-      "data": "25/11/2025",
-      "semana": "3",
-      "tema": "REVISÃO BIOLOGIA SSA1 - FICHA 7",
-      "pdf": "https://janeladosport.github.io/gabaritofichas/files/REVBIOSSA1_F7.pdf",
-      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabarito7.json"
+      "tema": "REVISÃO BIOLOGIA SSA2 - FICHA 1",
+      "pdf": "https://janeladosport.github.io/gabaritofichas/files/REVBIOSSA2_F1.pdf",
+      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabBio1.json"
     }
   ]
 }
