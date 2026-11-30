@@ -67,7 +67,21 @@
             <td>${item.semana}</td>
             <td>${item.tema}</td>
             <td><a href="${item.pdf}" target="_blank" class="btn btn-outline-danger btn-sm">Abrir PDF</a></td>
-            <td><a href="index.html?file=${encodeURIComponent(item.gabarito)}" target="_blank" class="btn btn-primary btn-sm">Abrir Gabarito</a></td>
+            <td>
+              ${item.gabarito ? `
+                <a href="index.html?file=${encodeURIComponent(item.gabarito)}"
+                  target="_blank" class="btn btn-primary btn-sm">
+                  Gabarito
+                </a>
+              ` : ''}
+
+              ${item.gabaritoPdf ? `
+                <a href="${item.gabaritoPdf}"
+                  target="_blank" class="btn btn-outline-danger btn-sm">
+                  Gabarito PDF
+                </a>
+              ` : ''}
+            </td>
           `;
           tbody.appendChild(tr);
         });
