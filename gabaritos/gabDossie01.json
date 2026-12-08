@@ -1,0 +1,83 @@
+{
+  "name": "Dossiê doenças 01",
+  "questions": [
+    {
+      "num": 1,
+      "code": "74829105",
+      "answer": "A",
+      "stars": 0,
+      "note": ""
+    },
+    {
+      "num": 2,
+      "code": "39184726",
+      "answer": "C",
+      "stars": 0,
+      "note": ""
+    },
+    {
+      "num": 3,
+      "code": "60592831",
+      "answer": "D",
+      "stars": 0,
+      "note": ""
+    },
+    {
+      "num": 4,
+      "code": "82736490",
+      "answer": "D",
+      "stars": 0,
+      "note": ""
+    },
+    {
+      "num": 5,
+      "code": "19485723",
+      "answer": "A",
+      "stars": 0,
+      "note": ""
+    },
+    {
+      "num": 6,
+      "code": "51829374",
+      "answer": "A",
+      "stars": 0,
+      "note": ""
+    },
+    {
+      "num": 7,
+      "code": "94018265",
+      "answer": "A",
+      "stars": 0,
+      "note": ""
+    },
+    {
+      "num": 8,
+      "code": "27384910",
+      "answer": "A",
+      "stars": 0,
+      "note": ""
+    },
+    {
+      "num": 9,
+      "code": "68192047",
+      "answer": "A",
+      "stars": 0,
+      "note": ""
+    },
+    {
+      "num": 10,
+      "code": "43091852",
+      "answer": "A",
+      "stars": 0,
+      "note": ""
+    },
+    {
+      "num": 11,
+      "code": "85920134",
+      "answer": "A",
+      "stars": 0,
+      "note": ""
+    }
+  ],
+  "createdAt": 1775639880000
+}
