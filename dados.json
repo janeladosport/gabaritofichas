@@ -23,6 +23,22 @@
       "pdf": "https://janeladosport.github.io/gabaritofichas/files/HISTÓRIA EM PERNAMBUCO.pdf",
       "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabHistPE.json",
       "gabaritoPdf": "https://janeladosport.github.io/gabaritofichas/files/GABARITO - HISTÓRIA EM PERNAMBUCO.pdf"
+    },
+    {
+      "data": "08/12/2026",
+      "semana": "3",
+      "tema": "REVISÃO VERTEBRADOS - BIOLOGIA SSA2",
+      "pdf": "https://janeladosport.github.io/2oanoestudos/EXERCÍCIOS/VERTEBRADOS.pdf",
+      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabVertebrados.json",
+      "gabaritoPdf": "https://janeladosport.github.io/gabaritofichas/files/GABARITO - VERTEBRADOS.pdf"
+    },
+    {
+      "data": "08/12/2026",
+      "semana": "3",
+      "tema": "DOSSIÊ DOENÇAS 01 - BIOLOGIA SSA2",
+      "pdf": "https://janeladosport.github.io/2oanoestudos/EXERCÍCIOS/DOSSIÊ DOENÇAS 01.pdf",
+      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabDossie01.json",
+      "gabaritoPdf": "https://janeladosport.github.io/gabaritofichas/files/GABARITO - DOSSIÊ DOENÇAS 01.pdf"
     }
   ]
 }
