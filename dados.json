@@ -39,6 +39,14 @@
       "pdf": "https://janeladosport.github.io/2oanoestudos/EXERCÍCIOS/DOSSIÊ DOENÇAS 01.pdf",
       "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabDossie01.json",
       "gabaritoPdf": "https://janeladosport.github.io/gabaritofichas/files/GABARITO - DOSSIÊ DOENÇAS 01.pdf"
+    },
+    {
+      "data": "10/12/2026",
+      "semana": "4",
+      "tema": "REVISÃO FINAL BIOLOGIA SSA2",
+      "pdf": "https://janeladosport.github.io/2oanoestudos/EXERCÍCIOS/REVISÃO FINAL BIOLOGIA.pdf",
+      "gabarito": "https://janeladosport.github.io/gabaritofichas/gabaritos/gabRevFinBio.json",
+      "gabaritoPdf": "https://janeladosport.github.io/gabaritofichas/files/GABARITO - REVISÃO FINAL BIOLOGIA.pdf"
     }
   ]
 }
